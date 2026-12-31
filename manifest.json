@@ -1,0 +1,9 @@
+{
+  "name": "Italiano con Roger - Full Course",
+  "short_name": "Italiano con Roger",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f5ef",
+  "theme_color": "#183c35",
+  "description": "A step-by-step Italian learning course from A1 to C2."
+}

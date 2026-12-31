@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c35">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <title>Italiano con Roger</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark">🇮🇹</div>
+    <div><strong>Italiano con Roger</strong><small>Your journey to fluent Italian</small></div>
+    <button id="resetBtn" class="quiet" title="Reset learning progress">Reset</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">IL TUO CORSO DI ITALIANO</div>
+      <h1>Learn Italian.<br><em>One step at a time.</em></h1>
+      <p>Short, friendly lessons with slow pronunciation, repeat-after-me practice and useful conversations.</p>
+      <div class="hero-stats">
+        <div><b id="completedCount">0</b><span>lessons completed</span></div>
+        <div><b id="wordCount">0</b><span>words practised</span></div>
+        <div><b>15 min</b><span>daily target</span></div>
+      </div>
+    </section>
+
+    <section class="daily-card">
+      <div><span class="eyebrow">TODAY'S PRACTICE</span><h2>Piccoli passi, grandi progressi.</h2><p>Small steps, big progress.</p></div>
+      <button id="continueBtn" class="primary">Continue learning <span>→</span></button>
+    </section>
+
+    <section class="section-heading">
+      <div><span class="eyebrow">YOUR LEARNING PATH</span><h2>Choose your level</h2></div>
+      <span class="muted">A1 to C2</span>
+    </section>
+    <div id="levels" class="levels"></div>
+
+    <section id="lessonArea" class="lesson-area hidden">
+      <div class="lesson-top"><button id="backBtn" class="quiet">← All levels</button><span id="lessonLevel" class="eyebrow"></span></div>
+      <div class="lesson-heading"><div><span class="eyebrow">YOUR LESSON</span><h2 id="lessonTitle"></h2><p id="lessonDescription"></p></div><span id="lessonNumber" class="lesson-number"></span></div>
+      <div class="lesson-panel">
+        <span class="eyebrow">LISTEN & REPEAT</span>
+        <div id="phraseItalian" class="phrase"></div>
+        <div id="phrasePhonetic" class="phonetic"></div>
+        <div id="phraseEnglish" class="translation"></div>
+        <div class="audio-actions"><button id="listenBtn" class="primary">▶ Listen slowly</button><button id="repeatBtn" class="secondary">↻ Listen again</button></div>
+        <p class="tip">Say the Italian sentence aloud. Pause, then repeat it two or three times.</p>
+      </div>
+      <div class="lesson-panel">
+        <span class="eyebrow">USEFUL WORDS</span>
+        <div id="vocab" class="vocab"></div>
+      </div>
+      <div class="lesson-panel">
+        <span class="eyebrow">QUICK PRACTICE</span>
+        <h3 id="question"></h3>
+        <div id="answers" class="answers"></div>
+        <p id="feedback" aria-live="polite"></p>
+      </div>
+      <button id="completeBtn" class="primary wide">Mark lesson as complete ✓</button>
+    </section>
+
+    <footer>Made with care, one Italian sentence at a time. <span>Buono studio, Roger! 🇮🇹</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
